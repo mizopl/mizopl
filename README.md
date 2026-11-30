@@ -19,6 +19,29 @@ I work on a regular laptop with occasional cloud GPUs, pairing language models (
 - [**`dreval-drug-response-transfer`**](https://github.com/mizopl/dreval-drug-response-transfer): Cross-study drug-response transfer and assay-offset audit (`CTRPv2` / `GDSC2` / `BeatAML2`).
 - [**`vesuvius-zdog-recto-parity`**](https://github.com/mizopl/vesuvius-zdog-recto-parity): Reproducible geometric filtering pipeline for Herculaneum scroll volumes (no papyrologist confirmations).
 
+<table>
+  <tr>
+    <td align="center" width="38%">
+      <a href="./assets/we_star_constellation_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_constellation_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_constellation_light.svg">
+          <img alt="Obsidian vault constellation" src="./assets/we_star_constellation_light.svg" width="200">
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="62%">
+      <a href="./assets/we_star_tree_teaser_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_tree_teaser_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_tree_teaser_light.svg">
+          <img alt="we-star reasoning-tree excerpt" src="./assets/we_star_tree_teaser_light.svg" width="380">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <sub>Everything here is open source. If you maintain an open math table or Lean repository with a gap worth checking, or have spare compute/API credits you would like pointed at open verification work, feel free to <a href="https://github.com/mizopl/we-star/issues/new">open an Issue on we-star</a>.</sub>

@@ -6,9 +6,11 @@ I work on a regular laptop with occasional cloud GPUs, pairing language models (
 
 ### Main Workbench
 
-- [**`mizopl/we-star`**](https://github.com/mizopl/we-star): Overview of accepted upstream merges (including `teorth/optimizationproblems`, `unitaryfoundation/stabrank`, `lisresearchgroup/math-rsi`, `bertdobbelaere/SorterHunter`, `IHTC-2024`, `solven-eu/matmulcatalog`, and `V3R1T4S`), corrections and withdrawals, Field Notes (`news/`), and an open starter kit (`StartFresh_v19/`).
+- [**`mizopl/we-star`**](https://github.com/mizopl/we-star): Overview of accepted upstream merges (including `google-deepmind/cryptids`, `teorth/optimizationproblems`, `unitaryfoundation/stabrank`, `lisresearchgroup/math-rsi`, `bertdobbelaere/SorterHunter`, `IHTC-2024`, `solven-eu/matmulcatalog`, and `V3R1T4S`), corrections and withdrawals, Field Notes (`news/`), and an open starter kit (`StartFresh_v19/`).
 
 ### Standalone Repositories
+
+- [**`pqc-formal-circuits`**](https://github.com/mizopl/pqc-formal-circuits): 16 bit-exact minimal-AND Boolean XAG circuits (JSON, Bristol Fashion for `MP-SPDZ`, Verilog-2001, constant-time C99) and 44 zero-Mathlib Lean `4.36.0` theorems for NIST FIPS 203 (`ML-KEM`) and `HQC` primitives (DOI: [`10.5281/zenodo.25104437`](https://doi.org/10.5281/zenodo.25104437)).
 
 - [**`hadamard-maxdet`**](https://github.com/mizopl/hadamard-maxdet): 8 improved constructive maximal-determinant lower bounds (`n = 81..117`), a 120-order Bareiss catalog, and 28 zero-axiom Lean 4.36.0 `n = 51` obstruction theorems.
 - [**`conway-99-graph`**](https://github.com/mizopl/conway-99-graph): 42 zero-axiom Lean 4 theorems and 54 LRAT UNSAT certificates on Conway's 99-graph (`srg(99,14,1,2)` remains open globally).
